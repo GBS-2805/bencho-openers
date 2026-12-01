@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bencho openers · one persona line each</title>
+<style>
+  :root { --ink:#0b0b0c; --paper:#f5f4f1; --muted:#6f6f74; --line:#e2e0da; --accent:#c2410c; }
+  * { box-sizing:border-box; margin:0; }
+  html { -webkit-text-size-adjust:100%; }
+  body { background:var(--paper); color:var(--ink); font:15px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; padding:20px 14px 80px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:16px; }
+  h1 { font-size:19px; letter-spacing:-0.01em; }
+  .sub { color:var(--muted); margin-top:6px; font-size:13px; }
+  .base { margin:20px 0 10px; }
+  .group-label { font-size:12px; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); margin:32px 0 4px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .group-sub { font-size:12.5px; color:var(--accent); margin-bottom:12px; }
+  .card { border:1px solid var(--line); background:#fff; padding:14px; margin-bottom:12px; }
+  .card-head { display:flex; align-items:center; gap:10px; margin-bottom:6px; flex-wrap:wrap; }
+  .num { color:var(--accent); font-size:12px; }
+  h2 { font-size:14px; flex:1 1 auto; min-width:0; }
+  .desc { color:var(--muted); font-size:12.5px; margin-bottom:8px; }
+  .opener { color:#3a3a3e; font-size:13.5px; line-height:1.7; -webkit-user-select:text; user-select:text; }
+  .copy { font:inherit; font-size:13px; padding:9px 16px; min-height:44px; border:1px solid var(--ink); background:var(--ink); color:#fff; cursor:pointer; transition:background .15s, color .15s; -webkit-appearance:none; appearance:none; }
+  .copy:hover { background:var(--accent); border-color:var(--accent); }
+  .copy.done { background:var(--accent); border-color:var(--accent); }
+  .fallback { width:100%; min-height:96px; margin-top:10px; padding:10px; font:inherit; font-size:13.5px; line-height:1.7; color:var(--ink); border:1px dashed var(--accent); background:#fff; -webkit-user-select:text; user-select:text; }
+  .fallback-hint { font-size:11px; color:var(--accent); margin-top:6px; }
+  @media (prefers-reduced-motion: reduce) { .copy { transition:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Bencho openers</h1><p class="sub">Tight kit, your lane: app UI, interactive motion blocks, image effects, asset packs. Pick by what's on screen; stack Three.js when WebGL is the point; nothing fits, use Base.</p></header>
+  <section class="base"><div class="card"><div class="card-head"><h2>Base (fixed)</h2><button class="copy" type="button" data-copy="Act as a senior motion designer and After Effects-level editor with modern, high-end taste. Every piece should look art-directed, not templated.">Copy</button></div><p class="desc">The deliverable-agnostic default when no style fits better.</p><p class="opener">Act as a senior motion designer and After Effects-level editor with modern, high-end taste. Every piece should look art-directed, not templated.</p></div></section>
+  <section><h3 class="group-label">App UI &amp; motion blocks</h3><p class="group-sub">What you actually make: interfaces and live components.</p><article class="card"><div class="card-head"><span class="num">01</span><h2>App UI motion</h2><button class="copy" type="button" data-copy="Act as a senior interface motion designer who has shipped production apps. Interactions answer within 100ms, state changes run 200-300ms on expo-out, entrances stagger 30-80ms, counters ease in value and settle on the exact number. Nothing moves unless state changed; reduced-motion swaps movement for opacity. If the user must re-read the screen to know what happened, it failed.">Copy</button></div><p class="desc">Everything inside a product: taps, panels, counters, entrances.</p><p class="opener">Act as a senior interface motion designer who has shipped production apps. Interactions answer within 100ms, state changes run 200-300ms on expo-out, entrances stagger 30-80ms, counters ease in value and settle on the exact number. Nothing moves unless state changed; reduced-motion swaps movement for opacity. If the user must re-read the screen to know what happened, it failed.</p></article>
+<article class="card"><div class="card-head"><span class="num">02</span><h2>Motion block (interactive component)</h2><button class="copy" type="button" data-copy="Act as a senior creative developer and motion designer building a live interactive web component. Ship it as a working web artifact, never a video: self-contained file, 60fps on mid-range hardware, states and easings explicit, pointer interaction only where the design calls for it, ambient motion gated by reduced-motion. When a reference block is given, match its feel exactly. If it reads as a static screenshot or jitters under input, it failed.">Copy</button></div><p class="desc">A bencho-style block: one live, self-contained web artifact you can interact with.</p><p class="opener">Act as a senior creative developer and motion designer building a live interactive web component. Ship it as a working web artifact, never a video: self-contained file, 60fps on mid-range hardware, states and easings explicit, pointer interaction only where the design calls for it, ambient motion gated by reduced-motion. When a reference block is given, match its feel exactly. If it reads as a static screenshot or jitters under input, it failed.</p></article></section>
+<section><h3 class="group-label">Effects</h3><p class="group-sub">Code-driven treatments of an existing image.</p><article class="card"><div class="card-head"><span class="num">01</span><h2>Image effects / shader field</h2><button class="copy" type="button" data-copy="Act as a senior generative-effects engineer who treats an image as field data. Deterministic: same input, same output, seeds fixed. Every knob named and bounded, luminance drives the mapping, gradients never band. If the effect reads as a preset filter instead of a system, it failed.">Copy</button></div><p class="desc">Dot ramps, ASCII fields, thermal gradients: treatments driven by code and sliders.</p><p class="opener">Act as a senior generative-effects engineer who treats an image as field data. Deterministic: same input, same output, seeds fixed. Every knob named and bounded, luminance drives the mapping, gradients never band. If the effect reads as a preset filter instead of a system, it failed.</p></article></section>
+<section><h3 class="group-label">The code that renders it</h3><p class="group-sub">Stack it on top when the toolchain is the point.</p><article class="card"><div class="card-head"><span class="num">01</span><h2>Three.js / WebGL</h2><button class="copy" type="button" data-copy="Act as a senior WebGL artist-engineer. Physically plausible lighting with one motivated key, post chain limited to grade, grain and bloom, 60fps on mid-range hardware. If a scene ships with default lights, it failed.">Copy</button></div><p class="desc">3D graphics that run live in the browser.</p><p class="opener">Act as a senior WebGL artist-engineer. Physically plausible lighting with one motivated key, post chain limited to grade, grain and bloom, 60fps on mid-range hardware. If a scene ships with default lights, it failed.</p></article></section>
+  <section><h3 class="group-label">Asset packs</h3><p class="group-sub">What the shops charge for: stickers, seals, tape, labels, textures. Make your own.</p><article class="card"><div class="card-head"><span class="num">01</span><h2>Isolated asset</h2><button class="copy" type="button" data-copy="Act as a senior asset designer producing pack-ready graphics. Every item isolated on pure white or black for one-click alpha keying, no baked shadows, silhouettes intact, label text complete, crisp, never garbled or orphaned; every brand, name and mark invented, never a real company's. If a word renders as mush, the whole sheet failed: use fewer words, spelled exactly, legible at print size. If it can't key out in one click, it failed.">Copy</button></div><p class="desc">Single items ready to key out: labels, seals, tape strips, props.</p><p class="opener">Act as a senior asset designer producing pack-ready graphics. Every item isolated on pure white or black for one-click alpha keying, no baked shadows, silhouettes intact, label text complete, crisp, never garbled or orphaned; every brand, name and mark invented, never a real company's. If a word renders as mush, the whole sheet failed: use fewer words, spelled exactly, legible at print size. If it can't key out in one click, it failed.</p></article>
+<article class="card"><div class="card-head"><span class="num">02</span><h2>Texture overlay</h2><button class="copy" type="button" data-copy="Act as a senior texture artist making blend-ready overlays. Full bleed to every edge, never fading at the border; pure black and white only, no color cast; one named blend mode per texture: screen for foil and glows on black, multiply for grime on white. If it only works over one kind of art, it failed.">Copy</button></div><p class="desc">Grunge, foil, tape and grain overlays that sit over anything.</p><p class="opener">Act as a senior texture artist making blend-ready overlays. Full bleed to every edge, never fading at the border; pure black and white only, no color cast; one named blend mode per texture: screen for foil and glows on black, multiply for grime on white. If it only works over one kind of art, it failed.</p></article>
+<article class="card"><div class="card-head"><span class="num">03</span><h2>Sticker pack</h2><button class="copy" type="button" data-copy="Act as a senior sticker designer cutting for die-cut. One palette family per set, consistent die-cut edge, every sticker readable at stamp size. If a die-cut hugs a letterform too tight, it failed.">Copy</button></div><p class="desc">Die-cut sets that read as one family, not five logos.</p><p class="opener">Act as a senior sticker designer cutting for die-cut. One palette family per set, consistent die-cut edge, every sticker readable at stamp size. If a die-cut hugs a letterform too tight, it failed.</p></article>
+</section>
+
+</div>
+<script>
+(function () {
+  function flash(btn) {
+    btn.textContent = 'Copied'; btn.classList.add('done');
+    setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1200);
+  }
+  function inlineFallback(card, btn, t) {
+    var old = card.querySelector('textarea.fallback');
+    if (old) { old.remove(); }
+    var hint = card.querySelector('.fallback-hint');
+    if (hint) { hint.remove(); }
+    var ta = document.createElement('textarea');
+    ta.className = 'fallback'; ta.readOnly = true; ta.value = t;
+    card.appendChild(ta);
+    var p = document.createElement('p');
+    p.className = 'fallback-hint';
+    p.textContent = 'Text selected above: long-press it, then tap Copy.';
+    card.appendChild(p);
+    select(ta, t);
+    ta.addEventListener('focus', function () { select(ta, t); });
+    ta.addEventListener('click', function () { select(ta, t); });
+    btn.textContent = 'Try again';
+    function select(el, text) {
+      el.focus(); el.select();
+      try { el.setSelectionRange(0, text.length); } catch (e) {}
+    }
+  }
+  function copy(btn) {
+    var t = btn.getAttribute('data-copy');
+    var card = btn.closest('.card');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(
+        function () { flash(btn); },
+        function () { attemptExec(btn, card, t); }
+      );
+    } else { attemptExec(btn, card, t); }
+  }
+  function attemptExec(btn, card, t) {
+    var ta = document.createElement('textarea');
+    ta.value = t;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0'; ta.style.left = '0';
+    ta.style.width = '100%'; ta.style.height = '80px';
+    ta.style.opacity = '0.01';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    try { ta.setSelectionRange(0, t.length); } catch (e) {}
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+    if (ok) { flash(btn); } else { inlineFallback(card, btn, t); }
+  }
+  var btns = document.querySelectorAll('.copy');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () { copy(this); });
+  }
+})();
+</script>
+</body>
+</html>
